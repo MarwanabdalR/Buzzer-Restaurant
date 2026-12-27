@@ -90,12 +90,12 @@ export const PhoneInputStep: React.FC<PhoneInputStepProps> = ({
                 </p>
               )}
             </div>
-            <pre className="text-white/50 text-sm">
-            🔑 Demo Credentials:
-            👤 User Account: 01234567890
-            🛡️ Admin Account: 01090378387 (Has full dashboard access)
-            🔑 OTP for both: 123456
-            </pre>
+            <div className="text-white/50 text-xs sm:text-sm leading-relaxed space-y-1 max-w-full break-words">
+              <div>🔑 Demo Credentials:</div>
+              <div>👤 User Account: 01234567890</div>
+              <div>🛡️ Admin Account: 01090378387 (Has full dashboard access)</div>
+              <div>🔑 OTP for both: 123456</div>
+            </div>
 
             {/* Invisible reCAPTCHA container */}
             <div id="recaptcha-container" />
@@ -125,4 +125,3 @@ export const PhoneInputStep: React.FC<PhoneInputStepProps> = ({
     </motion.div>
   );
 };
-
